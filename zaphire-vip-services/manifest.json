@@ -1,0 +1,24 @@
+{
+  "name": "Zaphire VIP Services",
+  "short_name": "Zaphire",
+  "description": "Una elegante aplicación web para Zaphire VIP Services, que ofrece experiencias y soluciones personalizadas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8F5",
+  "theme_color": "#D4A574",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zaphire VIP Services</title>
+
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#D4A574" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Zaphire" />
+
+    <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        background-image: linear-gradient(to bottom, #FDF8F5, #F9F0EA);
+        color: #4A3935;
+        min-height: 100vh;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      @keyframes logoAppear {
+        0% { opacity: 0; transform: scale(0.5); }
+        50% { opacity: 0.7; transform: scale(1.1); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes titleAppear {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes scrollInfinite {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+       @keyframes slideDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              'champagne-light': '#FDF8F5',
+              'champagne-pink': '#F9F0EA',
+              'blush': '#F5E8E0',
+              'gold': '#D4A574',
+              'gold-medium': '#C19660',
+              'gold-dark': '#B08A50',
+              'text-dark': '#4A3935',
+              'text-medium': '#6B5651',
+            },
+            boxShadow: {
+              'custom': '0 10px 30px rgba(180, 140, 100, 0.15)',
+              'custom-sm': '0 4px 15px rgba(180, 140, 100, 0.15)',
+              'custom-lg': '0 8px 25px rgba(180, 140, 100, 0.15)',
+              'custom-panel': '0 4px 20px rgba(180, 140, 100, 0.15)',
+              'custom-modal': '0 20px 60px rgba(180, 140, 100, 0.15)',
+            },
+            animation: {
+              logoAppear: 'logoAppear 2s ease-out forwards',
+              titleAppear: 'titleAppear 1s ease-out 1.5s forwards',
+              subtitleAppear: 'titleAppear 1s ease-out 2s forwards',
+              carouselAppear: 'titleAppear 1s ease-out 3s forwards',
+              scrollInfinite: 'scrollInfinite 25s linear infinite',
+              slideDown: 'slideDown 0.3s ease-out forwards',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@^19.2.0/client",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
